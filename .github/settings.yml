@@ -4,6 +4,13 @@ _extends: .github:common-settings.yaml
 repository:
   description: Projects and configuration for my ESPHome devices
 
+# Renovate uses these labels here. A label that is not listed gets deleted.
+labels:
+  - name: image
+    color: ededed
+  - name: workflow
+    color: ededed
+
 branches:
   - name: main
     protection:
