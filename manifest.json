@@ -8,15 +8,15 @@
       "chipFamily": "ESP32",
       "ota": {
         "path": "olimex-bluetooth-proxy-1349f4-esp32.ota.bin",
-        "md5": "701feb659085024f0dc308b744f8eab5",
-        "sha256": "a8d8b75b2136b23338150516b3bb7b6fac28dda907be69b8bf69760fdf8f2c3a"
+        "md5": "ca0be5b633fda6aa4fa57212c685ee2f",
+        "sha256": "64ff1b2f0d634a3da0d66d5d4e47496dacd63a41502cf874be42bf3369e67a77"
       },
       "parts": [
         {
           "path": "olimex-bluetooth-proxy-1349f4-esp32.factory.bin",
           "offset": 0,
-          "md5": "bc45a4414316668415a0f3c0703d3fed",
-          "sha256": "da5ee82be5a35d5225270ccf36c698bf234792133c47f23a2e3187165ddbe08f"
+          "md5": "4cc6e8cf64941b2624b365fd964f3355",
+          "sha256": "6b3432821726566c7335d85ec60fbc359d3a4f7e71cbe576ffce195342912802"
         }
       ]
     }
